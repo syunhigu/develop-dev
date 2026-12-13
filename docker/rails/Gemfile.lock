@@ -6,7 +6,7 @@ GEM
       activesupport (= 7.2.3.1)
       nio4r (~> 2.0)
       websocket-driver (>= 0.6.1)
-    actionmailbox (7.0.8.7)
+    actionmailbox (= 7.0.8.7)
       actionpack (= 7.0.8.7)
       activejob (= 7.0.8.7)
       activerecord (= 7.0.8.7)
