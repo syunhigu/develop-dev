@@ -12,18 +12,18 @@
 
 ## 2. Linuxディストリビューションを更新
 PowerShellでWSL2のUbuntu起動
-```
+```powershell
 wsl -d Ubuntu-24.04
 ```
 
 Ubuntu更新
-```
+```bash
 sudo apt-get update
 ```
 
 ## 3. WSL開発環境とVS Codeを連携
 適当な作業ディレクトリに移動し、WSL開発環境とVS Codeを連携する
-```
+```bash
 ubuntu@syunhigu-carbon:~ $
 ubuntu@syunhigu-carbon:~ $ cd git/syunhigu/develop-dev/
 ubuntu@syunhigu-carbon:~/git/syunhigu/develop-dev (master) $

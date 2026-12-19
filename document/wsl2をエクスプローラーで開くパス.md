@@ -1,7 +1,7 @@
 # wsl2をエクスプローラーで開くパス
 
 ## エクスプローラーの場合
-```text
+```bash
 \\wsl$\Ubuntu-24.04\home\ubuntu
 ```
 

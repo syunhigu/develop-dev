@@ -11,7 +11,7 @@
 ## 手順
 1. systemdの有効化
     systemdを有効化する為、以下のコマンドで /etc/wsl.conf を作成
-    ```
+    ```bash
     echo "[boot]
     systemd=true" | sudo tee /etc/wsl.conf
     cat /etc/wsl.conf
@@ -28,7 +28,7 @@
     公式の手順を参考にDockerをインストール  
     https://docs.docker.com/engine/install/ubuntu/  
     以下要約
-    ```
+    ```bash
     1. 
     sudo mkdir -p /etc/apt/keyrings
     curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
@@ -49,7 +49,7 @@
 3. Dockerを起動
     dockerをsystemdにサービス登録し、起動を確認  
     **自動で起動しているので、startは不要**
-    ```
+    ```bash
     sudo systemctl enable docker
     sudo systemctl status docker
     ```
@@ -57,7 +57,7 @@
 4. dockerグループへの追加  
     自分のアカウントでdockerコマンドが使えるようにグループに追加する  
     以下の例ではを ubuntu をdockerグループに追加。自身のアカウントに変更して実行。
-    ```
+    ```bash
     sudo usermod ubuntu -aG docker
     id ubuntu
     ```
@@ -65,7 +65,7 @@
 5. 動作確認  
     自分のアカウントのグループが反映されるよう、プルダウンメニューから再度Ubuntuを開く。  
     自分がdockerグループ所属になったことを確認して、いろいろコマンドを実行できたら終わり。
-    ```
+    ```bash
     コマンド確認
     id
     docker version
@@ -93,7 +93,7 @@
     1. ファイル作成及び配置  
         ![](./img/DockerBridgeNetworkのIPアドレス帯変更.png)
     2. Dockerを再起動
-        ```
+        ```bash
         sudo service docker restart
         ```
 2. コンテナ向けのproxy設定  

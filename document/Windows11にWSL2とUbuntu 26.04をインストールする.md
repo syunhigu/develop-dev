@@ -14,25 +14,25 @@ PowerShellを管理者として実行
 1. 画面左下のWindowsロゴ（スタートボタン）を右クリック  
 2. 表示されたメニューから「Windows Terminal（管理者）」または「PowerShell（管理者）」を選択  
     続いて、以下のコマンドを実行してWSLとVirtual Machine Platformを有効化
-    ```
+    ```powershell
     dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
     dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart  
     ```
     有効化したらWindowsを再起動し、以下のコマンドを実行してWSL 2を既定バージョンに設定
-    ```
+    ```powershell
     wsl --set-default-version 2
     ```
 ## 2. Ubuntu 26.04のインストール
 1. Linux 用 Windows サブシステムを最新バージョンに更新
-    ```
+    ```powershell
     wsl.exe --update
     ```
 2. オンライン ストアからダウンロードできる利用可能な Linux ディストリビューションの一覧を表示
-    ```
+    ```powershell
     wsl.exe --list --online
     ```
     実行結果
-    ```
+    ```powershell
     PS C:\WINDOWS\system32> wsl.exe --list --online
     インストールできる有効なディストリビューションの一覧を次に示します。
     'wsl.exe --install <Distro>' を使用してインストールします。
@@ -62,11 +62,11 @@ PowerShellを管理者として実行
     SUSE-Linux-Enterprise-15-SP6    SUSE Linux Enterprise 15 SP6
     ```
 3. Ubuntu 26.04のインストール
-    ```
+    ```powershell
     wsl.exe --install -d Ubuntu-26.04
     ```
     実行結果
-    ```
+    ```powershell
     PS C:\WINDOWS\system32> wsl.exe --install -d Ubuntu-26.04
     ダウンロードしています: Ubuntu 26.04 LTS
     インストールしています: Ubuntu 26.04 LTS
@@ -94,7 +94,7 @@ PowerShellを管理者として実行
     PS C:\WINDOWS\system32>
     ```
 - 実行している WSL のバージョンを確認する
-    ```
+    ```powershell
     wsl --list -v
 
     実行結果

@@ -4,7 +4,7 @@ https://qiita.com/studio_meowtoon/items/719e6765dd11f17a0b19
 ## 環境
 Windows 11 Pro 25H2 を使用  
 詳細
-```
+```bash
 PS C:\Users\syunhigu> wsl --version
 WSL バージョン: 2.6.1.0
 カーネル バージョン: 6.6.87.2-1
@@ -22,7 +22,7 @@ PS C:\Users\syunhigu>
 
 ## Git のインストールと設定
 * インストール
-```
+```bash
 ubuntu@syunhigu-carbon:~$ sudo apt update
 [sudo] password for ubuntu:
 ～略～
@@ -58,7 +58,7 @@ ubuntu@syunhigu-carbon:~$
 ```
 
 * バージョン確認
-```
+```bash
 ubuntu@syunhigu-carbon:~$ git --version
 git version 2.43.0
 ubuntu@syunhigu-carbon:~$
@@ -66,13 +66,13 @@ ubuntu@syunhigu-carbon:~$
 
 * 設定
 ※必要に応じて実施
-```
+```bash
 $ git config --global user.name "YOUR NAME"
 $ git config --global user.email awesome@company.com
 ```
 
 * Git のオプションを設定
-```
+```bash
 $ git config  --global core.autocrlf false
 $ git config  --global core.quotepath false
 
@@ -95,7 +95,7 @@ git config --global core.precomposeunicode true
 git config --global merge.conflictStyle diff3
 ```
 ## 設定確認
-```
+```bash
 ubuntu@FBC-PC63:~$ git config -l
 user.name=example
 user.email=example@example.com
@@ -113,11 +113,12 @@ ubuntu@syunhigu-carbon:~$
 
 ## 暗号キー の作成及び設定
 * ディレクトリ作成及びファイル設定 
+```bash
 mkdir ~/.ssh
 touch ~/.ssh/config
 chmod 700 ~/.ssh
 chmod 600 ~/.ssh/*
-```
+
 ubuntu@syunhigu-carbon:~$ ll -a
 total 44
 drwxr-x--- 5 ubuntu ubuntu 4096 Jan  9 00:01 ./
@@ -144,7 +145,7 @@ ubuntu@syunhigu-carbon:~$
 ```
 
 * 暗号キーの作成
-```
+```bash
 ubuntu@syunhigu-carbon:~$ cd .ssh/
 ubuntu@syunhigu-carbon:~/.ssh$ ll
 total 8
@@ -178,7 +179,7 @@ ubuntu@syunhigu-carbon:~/.ssh$
 ```
 
 * 暗号キーの設定
-```
+```bash
 ubuntu@syunhigu-carbon:~/.ssh$ vi config
 ubuntu@syunhigu-carbon:~/.ssh$ cat config
 Host *
@@ -201,7 +202,7 @@ ubuntu@syunhigu-carbon:~/.ssh$
 * 暗号キーのgitへ登録
 * 接続テスト  
 ※Hi～ のメッセージが出ればok  
-```
+```bash
 ubuntu@syunhigu-carbon:~/.ssh$ ssh -T github-private
 Warning: Permanently added 'github.com' (ED25519) to the list of known hosts.
 Hi syunhigu! You've successfully authenticated, but GitHub does not provide shell access.

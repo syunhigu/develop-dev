@@ -6,12 +6,12 @@ https://ponsuke-tarou.hatenablog.com/entry/2020/02/27/214335
 * mysql-client-coreをインストール
 
 ## リポジトリ一覧を更新
-```
+```bash
 sudo apt update
 ```
 
 ## mysql-clientのパッケージを検索
-```
+```bash
 ubuntu@syunhigu-carbon:~$ apt search mysql-client
 Sorting... Done
 Full Text Search... Done
@@ -34,7 +34,7 @@ ubuntu@syunhigu-carbon:~$
 ```
 
 ## mysql-client-coreをインストール
-```
+```bash
 ubuntu@syunhigu-carbon:~$ sudo apt install mysql-client-core-8.0
 Reading package lists... Done
 Building dependency tree... Done
@@ -56,7 +56,7 @@ ubuntu@syunhigu-carbon:~$
 ```
 
 ## 対象のmysqlサーバーに接続
-```
+```bash
 ubuntu@syunhigu-carbon:~ $ mysql -h 127.0.0.1 -P 33306 -u root -p
 Enter password:
 Welcome to the MySQL monitor.  Commands end with ; or \g.

@@ -91,7 +91,7 @@ cat /etc/os-release
 
 WSL2環境ではsystemd関連の設定が不足しているとエラーで止まることがある。事前に以下のファイルを編集しておくと安定する。
 
-```
+```powershell
 notepad %USERPROFILE%\.wslconfig
 ```
 

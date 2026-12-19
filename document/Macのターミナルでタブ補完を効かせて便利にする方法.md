@@ -6,7 +6,7 @@
 * まとめ
 
 ## 最新のzshのインストール
-```
+```bash
 $ echo $SHELL               
 /bin/zsh
 $ brew install zsh
@@ -24,11 +24,11 @@ $ brew install zsh-completions
 ```
 
 ## ~/.zshrcの記述
-```
+```bash
 $ vi ~/.zshrc
 ```
 下記追記
-```
+```bash
 # 補完機能を有効にする
 autoload -Uz compinit
 compinit -u
@@ -50,6 +50,6 @@ zstyle ':completion:*' list-colors ''
 setopt correct
 ```
 保存したらターミナルを開き直すか、下記コマンドを実行
-```
+```bash
 $ source ~/.zshrc
 ```
