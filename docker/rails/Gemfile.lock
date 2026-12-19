@@ -102,7 +102,7 @@ GEM
     jbuilder (2.11.5)
       actionview (>= 5.0.0)
       activesupport (< 8.0.5.2)
-    loofah (2.25.2)
+    loofah (2.25.3)
       crass (<= 1.0.7)
       nokogiri (>= 1.12.0, < 1.19.5)
     mail (2.9.1)
@@ -155,7 +155,7 @@ GEM
       minitest
       nokogiri (>= 1.12.0, < 1.19.5)
     rails-html-sanitizer (1.7.1)
-      loofah (< 2.25.2)
+      loofah (>= 2.21.0, < 2.25.3)
       nokogiri (>= 1.12.0, < 1.19.5)
     railties (7.0.8.7)
       actionpack (< 8.0.5.2)
